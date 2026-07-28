@@ -1,0 +1,8 @@
+.env.example
+.env
+
+serviceAccountKey.json
+
+node_modules/
+
+npm-debug.log*

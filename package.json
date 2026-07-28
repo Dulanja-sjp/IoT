@@ -1,0 +1,31 @@
+{
+  "name": "esp32-realtime-analytics",
+  "version": "1.0.0",
+  "description": "Real-Time Data Analytics Dashboard and API for ESP32 Athlete Monitor (MPU9250 + MAX30105)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "esp32",
+    "mpu9250",
+    "max30105",
+    "firebase",
+    "realtime",
+    "analytics",
+    "socket.io",
+    "express",
+    "athlete-monitor"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.7.9",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.22.2",
+    "firebase-admin": "^14.2.0",
+    "socket.io": "^4.8.3"
+  }
+}
